@@ -1,5 +1,5 @@
 <a href="https://udbhavram.com">
-  <img align="right" width="290" src="./assets/ct-axial.gif" alt="Real axial CT slices with multi-organ segmentation contours (TotalSegmentator s0011, CC BY 4.0)" />
+  <img align="right" width="290" src="./assets/ct-scan.gif" alt="Real axial CT slices with multi-organ segmentation contours (TotalSegmentator s0011, CC BY 4.0)" />
 </a>
 
 ### Hey, I'm Udbhav
