@@ -1,4 +1,4 @@
-name: Update Profile
+name: Update Contribution Graph
 
 on:
   schedule:
@@ -20,20 +20,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Update neofetch SVGs and README activity
+      - name: Regenerate contribution graph SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: udiram
         run: python3 scripts/generate_profile.py
 
-      - name: Commit updates if changed
+      - name: Commit updated graph if changed
         run: |
-          if [ -n "$(git status --porcelain assets/ README.md)" ]; then
+          if [ -n "$(git status --porcelain assets/)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/ README.md
-            git commit -m "chore: refresh profile stats and recent activity"
+            git add assets/
+            git commit -m "chore: refresh live contribution graph"
             git push
           else
-            echo "No profile changes to commit."
+            echo "No graph changes to commit."
           fi
