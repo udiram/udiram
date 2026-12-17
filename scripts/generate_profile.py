@@ -732,7 +732,7 @@ def render_telemetry(metrics: dict[str, Any], mode: str) -> str:
 
     kpis = [
         (f"{metrics['total_contributions']:,}", "CONTRIBUTIONS · 12 MO", t["green"]),
-        (f"{metrics['merged_prs']:,}", "MERGED PRS · ALL-TIME", t["ink"]),
+        (f"{metrics['merged_prs']:,}", "PUBLIC MERGED PRS", t["ink"]),
         (f"{metrics['public_source_repos']}", "PUBLIC SOURCE REPOS", t["ink"]),
         (f"{metrics['active_days']}", f"ACTIVE DAYS · PEAK {metrics['peak_week']}/WK", t["rust"]),
     ]
