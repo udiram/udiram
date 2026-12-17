@@ -1,4 +1,4 @@
-name: Update Profile Telemetry
+name: Update Profile
 
 on:
   schedule:
@@ -20,20 +20,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Regenerate profile SVGs
+      - name: Update neofetch SVGs and README activity
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: udiram
         run: python3 scripts/generate_profile.py
 
-      - name: Commit updated assets if changed
+      - name: Commit updates if changed
         run: |
-          if [ -n "$(git status --porcelain assets/)" ]; then
+          if [ -n "$(git status --porcelain assets/ README.md)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/
-            git commit -m "chore: refresh live profile telemetry SVGs"
+            git add assets/ README.md
+            git commit -m "chore: refresh profile stats and recent activity"
             git push
           else
-            echo "No telemetry changes to commit."
+            echo "No profile changes to commit."
           fi
