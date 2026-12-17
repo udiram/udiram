@@ -2,7 +2,7 @@
   <img align="right" width="290" src="./assets/ct-axial.gif" alt="Real axial CT slices with multi-organ segmentation contours (TotalSegmentator s0011, CC BY 4.0)" />
 </a>
 
-## Hey, I'm Udbhav
+### Hey, I'm Udbhav
 
 Medical Physics PhD student at **UW–Madison** ([Zhang Lab](https://zhanglab.up.railway.app/)) and research collaborator at **UAB Radiation Oncology**.
 
@@ -75,7 +75,19 @@ I build clinical AI models, medical imaging tools, and open-source software for 
 - **[manim-ppt](https://github.com/udiram/manim-ppt)** — Exports Manim animations as native, editable PowerPoint Morph shapes (no video clips)
 - **[SpectrePDF](https://github.com/udiram/SpectrePDF)** — High-resolution OCR detection and irreversible PDF redaction for de-identification
 - **[udbhavram.com](https://github.com/udiram/udbhavram.com)** — Personal research site featuring an interactive real-CT browser slice viewer
-- **Upstream contributions** — [Project MONAI](https://github.com/Project-MONAI/tutorials/pull/1129) · [OpenHands](https://github.com/OpenHands/OpenHands/pull/731)
+
+---
+
+### Open-source contributions
+
+| Repository | Contribution | PR |
+| :--- | :--- | :--- |
+| **[Project-MONAI/MONAI](https://github.com/Project-MONAI/MONAI)** & **[tutorials](https://github.com/Project-MONAI/tutorials)** | `BlobLoss` for instance-imbalance-aware segmentation; tutorial datalist generator | <a href="https://github.com/Project-MONAI/tutorials/pull/1129"><img alt="merged #1129" src="https://img.shields.io/badge/merged-%231129-8957e5?style=flat-square&labelColor=161b22" /></a> <a href="https://github.com/Project-MONAI/MONAI/pull/9376"><img alt="open #9376" src="https://img.shields.io/badge/open-%239376-238636?style=flat-square&labelColor=161b22" /></a> |
+| **[steipete/CodexBar](https://github.com/steipete/CodexBar)** | Surface Grok Bot spend & request counts in Cursor usage dashboard | <a href="https://github.com/steipete/CodexBar/pull/5423"><img alt="merged #5423" src="https://img.shields.io/badge/merged-%235423-8957e5?style=flat-square&labelColor=161b22" /></a> |
+| **[wasserth/TotalSegmentator](https://github.com/wasserth/TotalSegmentator)** | Forward device & handle `existing_stats` in `totalseg_get_phase` head/neck path | <a href="https://github.com/wasserth/TotalSegmentator/pull/657"><img alt="open #657" src="https://img.shields.io/badge/open-%23657-238636?style=flat-square&labelColor=161b22" /></a> |
+| **[huggingface/accelerate](https://github.com/huggingface/accelerate)** | Prevent `infer_auto_device_map` from stranding GPUs on outlier `no_split` layers | <a href="https://github.com/huggingface/accelerate/pull/4638"><img alt="open #4638" src="https://img.shields.io/badge/open-%234638-238636?style=flat-square&labelColor=161b22" /></a> |
+| **[BerriAI/litellm](https://github.com/BerriAI/litellm)** | Map vLLM 0.10+ reasoning fields in non-streaming responses | <a href="https://github.com/BerriAI/litellm/pull/57684"><img alt="open #57684" src="https://img.shields.io/badge/open-%2357684-238636?style=flat-square&labelColor=161b22" /></a> |
+| **[lollipopkit/ServerBox](https://github.com/lollipopkit/ServerBox)** · **[OpenHands](https://github.com/OpenHands/OpenHands)** | NVIDIA 575+ XML power telemetry (also `Termora`, `Olares`); macOS Docker setup | <a href="https://github.com/lollipopkit/ServerBox/pull/2125"><img alt="merged #2125" src="https://img.shields.io/badge/merged-%232125-8957e5?style=flat-square&labelColor=161b22" /></a> <a href="https://github.com/OpenHands/OpenHands/pull/731"><img alt="merged #731" src="https://img.shields.io/badge/merged-%23731-8957e5?style=flat-square&labelColor=161b22" /></a> |
 
 ---
 
