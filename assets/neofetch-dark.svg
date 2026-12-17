@@ -52,8 +52,8 @@
   <text x="360" y="272" class="mono"><tspan fill="#ffa657">Email</tspan><tspan fill="#484f58">: .................................. </tspan><tspan fill="#79c0ff">ramu@mcmaster.ca</tspan></text>
   <text x="360" y="308" class="mono" fill="#e6edf3" font-weight="600">GitHub · synced 2026-12-17</text>
   <line x1="360" y1="322" x2="813" y2="322" stroke="#30363d" stroke-width="1"/>
-  <text x="360" y="344" class="mono"><tspan fill="#ffa657">Contributions</tspan><tspan fill="#484f58">: ........... </tspan><tspan fill="#79c0ff">2,502 (12 mo) · 164 active days</tspan></text>
-  <text x="360" y="362" class="mono"><tspan fill="#ffa657">Repositories</tspan><tspan fill="#484f58">: .......... </tspan><tspan fill="#79c0ff">48 public source · 443 public PRs</tspan></text>
+  <text x="360" y="344" class="mono"><tspan fill="#ffa657">Contributions</tspan><tspan fill="#484f58">: ........... </tspan><tspan fill="#79c0ff">2,503 (12 mo) · 164 active days</tspan></text>
+  <text x="360" y="362" class="mono"><tspan fill="#ffa657">Repositories</tspan><tspan fill="#484f58">: ........... </tspan><tspan fill="#79c0ff">48 public source · 40 public PRs</tspan></text>
   <text x="360" y="380" class="mono"><tspan fill="#ffa657">Peak week</tspan><tspan fill="#484f58">: ............................. </tspan><tspan fill="#79c0ff">415 contributions</tspan></text>
   <text x="360" y="398" class="mono"><tspan fill="#ffa657">Languages</tspan><tspan fill="#484f58">: ......... </tspan><tspan fill="#79c0ff">Python 40% · HTML/CSS 17% · C/C++ 16%</tspan></text>
 </svg>
