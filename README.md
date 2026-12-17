@@ -1,14 +1,35 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-light.svg">
-  <img alt="Live 52-week GitHub contribution graph for @udiram" src="./assets/contrib-light.svg" width="100%">
-</picture>
+<a href="https://udbhavram.com">
+  <img align="right" width="320" src="./assets/ct-axial.gif" alt="Real axial CT slices with multi-organ segmentation contours (TotalSegmentator s0011, CC BY 4.0)" />
+</a>
 
-### Hey, I'm Udbhav
+## Hey, I'm Udbhav
 
-Medical Physics PhD student at **UW–Madison** (Zhang Lab) and research collaborator at **UAB Radiation Oncology**. I build clinical AI models, medical imaging software, and open-source tools for radiology and radiotherapy — plus the occasional graphics or developer-tooling rabbit hole.
+Medical Physics PhD student at **UW–Madison** ([Zhang Lab](https://zhanglab.up.railway.app/)) and research collaborator at **UAB Radiation Oncology**.
 
-[udbhavram.com](https://udbhavram.com) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Udbhav+S+Ram) · [Hugging Face](https://huggingface.co/ramu9703) · [LinkedIn](https://www.linkedin.com/in/udbhav-ram-engineering-and-medicine/) · [X](https://twitter.com/UdbhavRam) · [Email](mailto:ramu@mcmaster.ca)
+I build clinical AI models, medical imaging tools, and open-source software for radiology and radiotherapy — plus the occasional graphics or developer-tooling rabbit hole.
+
+<p>
+  <a href="https://udbhavram.com"><img alt="udbhavram.com" src="https://img.shields.io/badge/udbhavram.com-161b22?style=flat-square&logo=googlechrome&logoColor=e6edf3" /></a>
+  <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Udbhav+S+Ram"><img alt="PubMed" src="https://img.shields.io/badge/PubMed-161b22?style=flat-square&logo=pubmed&logoColor=58a6ff" /></a>
+  <a href="https://huggingface.co/ramu9703"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-161b22?style=flat-square&logo=huggingface&logoColor=ffd21e" /></a>
+  <a href="https://www.linkedin.com/in/udbhav-ram-engineering-and-medicine/"><img alt="LinkedIn" src="https://img.shields.io/badge/in-LinkedIn-161b22?style=flat-square&labelColor=0a66c2" /></a>
+  <a href="https://twitter.com/UdbhavRam"><img alt="X" src="https://img.shields.io/badge/@UdbhavRam-161b22?style=flat-square&logo=x&logoColor=e6edf3" /></a>
+  <a href="mailto:ramu@mcmaster.ca"><img alt="Email" src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=ea4335" /></a>
+</p>
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776ab" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=ee4c2c" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178c6" />
+  <img alt="React" src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61dafb" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688" />
+  <img alt="Tauri" src="https://img.shields.io/badge/Tauri-161b22?style=flat-square&logo=tauri&logoColor=ffc131" />
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=00599c" />
+  <img alt="MONAI" src="https://img.shields.io/badge/MONAI-161b22?style=flat-square&logo=nvidia&logoColor=76b900" />
+  <img alt="DICOM and FHIR" src="https://img.shields.io/badge/HL7-DICOM_%C2%B7_FHIR-161b22?style=flat-square&labelColor=244c40" />
+</p>
+
+<br clear="both" />
 
 ---
 
@@ -78,4 +99,12 @@ Medical Physics PhD student at **UW–Madison** (Zhang Lab) and research collabo
 
 </details>
 
-<sub>All medical AI models, benchmarks, and imaging workflows linked here are research software, not cleared medical devices.</sub>
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-light.svg">
+  <img alt="Live 52-week GitHub contribution graph for @udiram" src="./assets/contrib-light.svg" width="100%">
+</picture>
+
+<sub>All medical AI models, benchmarks, and imaging workflows here are research software, not cleared medical devices. Header CT: TotalSegmentator v2.0.1 subject s0011 (CC BY 4.0).</sub>
