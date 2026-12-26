@@ -389,6 +389,7 @@
   <rect x="810.0" y="64.5" width="12" height="12" rx="2.5" fill="#ebedf0" stroke="rgba(27,31,35,0.06)" stroke-width="0.6"/>
   <rect x="810.0" y="80.0" width="12" height="12" rx="2.5" fill="#ebedf0" stroke="rgba(27,31,35,0.06)" stroke-width="0.6"/>
   <rect x="810.0" y="95.5" width="12" height="12" rx="2.5" fill="#ebedf0" stroke="rgba(27,31,35,0.06)" stroke-width="0.6"/>
+  <rect x="810.0" y="111.0" width="12" height="12" rx="2.5" fill="#ebedf0" stroke="rgba(27,31,35,0.06)" stroke-width="0.6"/>
   <text x="4.0" y="139.0" class="lbl" fill="#656d76">2,648 contributions in the last year · 165 active days · peak 415/wk</text>
   <text x="822.0" y="139.0" class="lbl" fill="#656d76" text-anchor="end">More</text>
   <text x="720.0" y="139.0" class="lbl" fill="#656d76" text-anchor="end">Less</text>
